@@ -17,8 +17,13 @@
 -- Important: Every referee must be paired with every team, regardless of existing match assignments.
 
 
+-----------------------------------------------------------------------
 
+select teams.name as team_name , referees.name as referee_name
+from referees
+cross join teams
 
+-----------------------------------------------------------------------
 
 
 
