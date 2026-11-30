@@ -11,13 +11,13 @@
 
 
 
-Create type employement_status AS ENUM(
+-- Create type employement_status AS ENUM(
 
-    'Permanent',
-    'Contract',
-    'Intern'
+--     'Permanent',
+--     'Contract',
+--     'Intern'
 
-)
+-- )
 
 
 
@@ -35,15 +35,31 @@ Create type employement_status AS ENUM(
 
 
 
+-- Create an enumerated data type named shift_type that accepts only three values:
+-- - 'Morning'
+-- - 'Evening'
+-- - 'Night'
+-- We'll use this data type in our employees table.
+
+------------------------------------------------------
+------------------------------------------------------
+
+
+
+-- Create type shift_type AS ENUM(
+
+--     'Morning',
+--     'Evening',
+--     'Night'
+
+-- )
 
 
 
 
 
-
-
-
-
+------------------------------------------------------
+------------------------------------------------------
 
 
 
